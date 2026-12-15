@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+🌟 **ABOUT ME | TECH ENTHUSIAST | INNOVATIVE THINKER**<br><br>🚀 I am a passionate, ambitious, and growth-oriented individual with a strong interest in technology, innovation, problem-solving, and continuous learning. I believe in combining technical knowledge, creativity, and analytical thinking to transform ideas into practical solutions.<br><br>💻 **Technical Interests & Capabilities**<br><br>I am enthusiastic about exploring emerging technologies and expanding my technical knowledge. My areas of interest include:<br><br>- 💡 Technology Exploration & Innovation<br>- 🧠 Analytical Thinking & Logical Reasoning<br>- ⚙️ Technical Troubleshooting & Problem-Solving<br>- 🔍 Technical Research & Information Analysis<br>- 📊 Data Interpretation & Critical Thinking<br>- 🌐 Digital Tools & Technology-Driven Solutions<br>- 🛠️ Learning New Software, Frameworks & Technologies<br>- 📚 Continuous Skill Development & Technical Learning<br><br>🎯 **Professional & Personal Strengths**<br><br>Beyond technical knowledge, I bring a versatile set of professional capabilities:<br><br>- 🤝 Effective Communication & Team Collaboration<br>- 🧩 Creative Thinking & Strategic Problem-Solving<br>- ⚡ Quick Learning & Adaptability<br>- 👨‍💻 Independent Working & Team Contribution<br>- 📅 Time Management & Task Prioritization<br>- 🎤 Presentation & Interpersonal Skills<br>- 🏆 Leadership Potential & Responsibility<br>- 🔥 Self-Motivation, Discipline & Consistency<br><br>🌱 **Mindset & Professional Approach**<br><br>I consider myself a proactive learner who enjoys taking on challenges, exploring new possibilities, and continuously improving both technical and interpersonal abilities. I value teamwork, innovation, professional ethics, adaptability, and a result-oriented approach.<br><br>🚀 **Vision & Career Aspirations**<br><br>My goal is to evolve into a well-rounded professional by strengthening my technical expertise, gaining practical experience, embracing emerging technologies, and contributing to meaningful projects. I aspire to create value through knowledge, innovation, collaboration, and a commitment to excellence.<br><br>✨ **"Learn Continuously | Innovate Fearlessly | Adapt Quickly | Execute Efficiently | Grow Consistently"**<br><br>🌍 Always curious. Always learning. Always evolving.
 
-<!--
-**gethanjalimane/gethanjalimane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![SurrealDB](https://img.shields.io/badge/SurrealDB-FF00A0?style=for-the-badge&logo=surrealdb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=gethanjalimane&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=gethanjalimane&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=gethanjalimane&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://komarev.com/ghpvc/?username=gethanjalimane&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
